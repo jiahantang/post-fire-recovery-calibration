@@ -1,0 +1,18 @@
+region: sw
+boundary: FAO/GAUL/2015/level1
+field: ADM1_NAME
+areas: [Yunnan Sheng, Sichuan Sheng]
+start: 2001
+end: 2025
+first: 2003
+last: 2021
+landmarks: [3,6,12]
+thresholds: [0.80,0.85,0.90,0.95]
+horizon: 60
+seed: 42
+tile: 2200
+workers: 8
+limit: 300000
+target: 200000
+summary_qa_max: 1
+rain_months: [5,6,7,8,9,10]

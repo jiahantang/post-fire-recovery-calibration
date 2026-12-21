@@ -1,0 +1,13 @@
+seed: 42
+seeds: [42, 43, 44, 45, 46]
+trials: 30
+bootstrap: 1000
+months: [3, 6, 12, 24, 36]
+calibration: [6, 12, 24]
+horizon: 36
+cap: 300
+block_m: 50000
+folds: 5
+train_until: 2015
+validation: 0.2
+

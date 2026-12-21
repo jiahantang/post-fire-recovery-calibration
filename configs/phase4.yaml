@@ -1,0 +1,17 @@
+seed: 42
+seeds: [42,43,44,45,46]
+trials: 30
+patience: 15
+max_epochs: 50
+batch: 1024
+bootstrap: 1000
+lr: [0.0005,0.02]
+wd: [0.000001,0.01]
+alpha: [0.2,0.95]
+sigma: [0.05,0.5]
+beta: [0.01,0.5]
+fold_sha: 0a621d6eb3304fe81d540c9c0606133af255bc93504377e087d876e7a062f42a
+panel: [B4, B6, B7, DDH, A2, A6, A8]
+horizon: 36
+ig_steps: 32
+random_seed_offset: 10000

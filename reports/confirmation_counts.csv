@@ -1,0 +1,15 @@
+key,L,theta,index,group,early1,early2,cross,N,checks
+sw_L3_theta0.80,3,0.8,ndvi,forest,4007,4,2388,6256,1000
+sw_L3_theta0.85,3,0.85,ndvi,forest,2878,4,2249,7385,1000
+sw_L3_theta0.90,3,0.9,ndvi,forest,1762,4,1919,8501,1000
+sw_L3_theta0.95,3,0.95,ndvi,forest,864,4,1302,9399,1000
+sw_L6_theta0.80,6,0.8,ndvi,forest,6915,4,1638,3348,1000
+sw_L6_theta0.85,6,0.85,ndvi,forest,5696,4,1868,4567,1000
+sw_L6_theta0.90,6,0.9,ndvi,forest,4247,5,1902,6015,1000
+sw_L6_theta0.95,6,0.95,ndvi,forest,2570,5,1559,7692,1000
+sw_L6_theta0.90_nirv,6,0.9,nirv,forest,2084,5,1248,8178,1000
+sw_L12_theta0.80,12,0.8,ndvi,forest,8970,5,56,1292,1000
+sw_L12_theta0.85,12,0.85,ndvi,forest,8215,5,72,2047,1000
+sw_L12_theta0.90,12,0.9,ndvi,forest,7132,6,87,3129,1000
+sw_L12_theta0.95,12,0.95,ndvi,forest,5382,10,196,4875,1000
+sw_L6_theta0.90_plus8,6,0.9,ndvi,plus8,9610,6,4682,12355,1000

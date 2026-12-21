@@ -1,0 +1,7 @@
+region,group,N,any_channel,temp,precip,soil,vpd
+R0,forest,6015,0,0,0,0,0
+R0,plus8,12355,0,0,0,0,0
+R6,forest,226,0,0,0,0,0
+R6,plus8,821,0,0,0,0,0
+R4,forest,220677,1200,1200,1200,1200,1200
+R4,plus8,151757,752,752,752,752,752

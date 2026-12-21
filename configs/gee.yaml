@@ -1,0 +1,3 @@
+project_env: GEE_PROJECT
+seed: 42
+collection: MODIS/061/MCD64A1

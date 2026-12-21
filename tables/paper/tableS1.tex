@@ -1,0 +1,20 @@
+% Requires booktabs and graphicx
+\begin{table*}[htbp]
+\centering\small
+\caption{Exploratory ablations. A2 is the prespecified model.}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+ID & Model & IBS & C & AUC12 & ICI12 \\
+\midrule
+A1 & Sequence only & 0.0951 $\pm$ 0.0196 & 0.8750 $\pm$ 0.0153 & 0.9272 $\pm$ 0.0233 & 0.0442 $\pm$ 0.0124 \\
+A2 & Transformer + static & 0.0944 $\pm$ 0.0230 & 0.8814 $\pm$ 0.0182 & 0.9300 $\pm$ 0.0224 & 0.0426 $\pm$ 0.0347 \\
+A3 & With engineered features & 0.0953 $\pm$ 0.0215 & 0.8787 $\pm$ 0.0164 & 0.9287 $\pm$ 0.0214 & 0.0436 $\pm$ 0.0255 \\
+A4 & No weather & 0.0942 $\pm$ 0.0208 & 0.8809 $\pm$ 0.0179 & 0.9286 $\pm$ 0.0235 & 0.0370 $\pm$ 0.0216 \\
+A5 & Pre-fire only & 0.1418 $\pm$ 0.0220 & 0.7650 $\pm$ 0.0246 & 0.8510 $\pm$ 0.0569 & 0.0543 $\pm$ 0.0239 \\
+A6 & GRU & 0.0929 $\pm$ 0.0208 & 0.8860 $\pm$ 0.0234 & 0.9267 $\pm$ 0.0253 & 0.0320 $\pm$ 0.0125 \\
+A7 & TCN & 0.0969 $\pm$ 0.0169 & 0.8575 $\pm$ 0.0180 & 0.9255 $\pm$ 0.0214 & 0.0391 $\pm$ 0.0160 \\
+A8 & PMF head & 0.0918 $\pm$ 0.0184 & 0.8905 $\pm$ 0.0212 & 0.9301 $\pm$ 0.0213 & 0.0336 $\pm$ 0.0115 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

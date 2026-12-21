@@ -1,0 +1,17 @@
+region,step,excluded,remaining
+R0,Burned in 2003-2021,0,83517
+R0,Full 36-month history,4038,79479
+R0,Fire-free history,531,78948
+R0,Prior IGBP 1-5,52643,26305
+R0,Valid monthly baseline,16038,10267
+R0,Exclude early recovery,4247,6020
+R0,Exclude early reburn,5,6015
+R0,Analysis cohort (cap in R4),0,6015
+R4,Burned in 2003-2021,0,665174
+R4,Full 36-month history,48365,616809
+R4,Fire-free history,533,616276
+R4,Prior IGBP 1-5,323986,292290
+R4,Valid monthly baseline,1354,290936
+R4,Exclude early recovery,70229,220707
+R4,Exclude early reburn,30,220677
+R4,Analysis cohort (cap in R4),177980,42697

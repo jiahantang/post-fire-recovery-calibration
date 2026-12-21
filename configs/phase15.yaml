@@ -1,0 +1,15 @@
+regions:
+  R0: [China, Yunnan Sheng, Sichuan Sheng]
+  R1: [China, Guangxi Zhuangzu Zizhiqu, Guizhou Sheng, Hunan Sheng, Jiangxi Sheng, Fujian Sheng]
+  R2: [Portugal]
+  R3: [Spain]
+  R4: [Australia, New South Wales, Victoria]
+  R5: [United States of America, California]
+  R6: [Russian Federation, Chitinskaya Oblast, Aginskiy Buryatskiy A. Okrug, Amurskaya Oblast]
+seed: 42
+seeds: [42,43,44,45,46]
+bootstrap: 1000
+rank: forest
+tile: 640
+workers: 10
+

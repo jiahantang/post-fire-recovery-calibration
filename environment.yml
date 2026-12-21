@@ -1,0 +1,27 @@
+name: deeprecover
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pip
+  - uv
+  - pip:
+      - torch @ https://download-r2.pytorch.org/whl/cu128/torch-2.9.1%2Bcu128-cp311-cp311-win_amd64.whl#sha256=633005a3700e81b5be0df2a7d3c1d48aced23ed927653797a3bd2b144a3aeeb6
+      - earthengine-api
+      - geemap
+      - numpy
+      - pandas
+      - pyarrow
+      - xarray
+      - rasterio
+      - geopandas
+      - scikit-learn
+      - scikit-survival
+      - lifelines
+      - pycox
+      - torchtuples
+      - captum
+      - optuna
+      - matplotlib
+      - seaborn
+      - pyyaml
+      - pytest

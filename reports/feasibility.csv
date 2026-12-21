@@ -1,0 +1,7 @@
+region,group,N,recovery,reburn,censored,fires,fires_reburn,min_pixels,min_groups
+R0,forest,6015,5010,8,997,1352,5,0,0
+R0,plus8,12355,10876,17,1462,2227,11,1,1
+R6,forest,226,70,11,145,56,5,0,0
+R6,plus8,821,382,24,415,101,7,0,0
+R4,forest,220677,217684,171,2822,2020,25,1,1
+R4,plus8,151757,149895,120,1742,2160,23,2,2

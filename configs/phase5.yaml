@@ -1,0 +1,7 @@
+models: [B4, B6, B7, DDH, A2, A6, A8]
+fractions_pct: [1, 2, 5, 10, 20]
+repeats: 20
+clip: 1.0e-7
+horizons: [12, 18, 24, 36, 48]
+bootstrap: 200
+seed: 42
