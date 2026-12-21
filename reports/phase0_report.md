@@ -4,7 +4,7 @@
 
 ## 实测结果
 
-初检时 项目父目录 存在，deeprecover 尚不存在，无历史 Git 仓库、数据或报告。已创建规定目录，原始指令保存在 docs/SPEC.md。系统未找到 conda 命令，使用项目内 Micromamba 建立名为 deeprecover 的 conda 环境。环境和安装缓存位于 .local，依赖清单见 environment.yml，Windows 版本记录见 configs/requirements-win64.lock。Git 采用仓库本地自动化身份 DeepRecover Automation。
+初检时 项目父目录 存在，deeprecover 尚不存在，无历史 Git 仓库、数据或报告。已创建规定目录。系统未找到 conda 命令，使用项目内 Micromamba 建立名为 deeprecover 的 conda 环境。环境和安装缓存位于 .local，依赖清单见 environment.yml，Windows 版本记录见 configs/requirements-win64.lock。
 
 | 检查项 | 结果 |
 | --- | --- |

@@ -1,6 +1,6 @@
 # DeepRecover
 
-Research materials for post-fire forest recovery in Southwest China (R0) and Southeast Australia (R4). This repository separates ranking, calibration, future-conditioned selection and transfer. Start with [the Phase 5 report](reports/phase5_report.md), [the design record](docs/SPEC.md), [the release dictionary](data/release/DATA_DICTIONARY.md) and [source terms](data/release/LICENSE_NOTES.md). This is an analysis handoff, with draft citation metadata and no blanket grant of redistribution rights.
+Research materials for post-fire forest recovery in Southwest China (R0) and Southeast Australia (R4). This repository separates ranking, calibration, future-conditioned selection and transfer. Start with [the Phase 5 report](reports/phase5_report.md), [the release dictionary](data/release/DATA_DICTIONARY.md) and [source terms](data/release/LICENSE_NOTES.md). With draft citation metadata and no blanket grant of redistribution rights.
 
 ## Environment
 
